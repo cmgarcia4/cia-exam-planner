@@ -4,9 +4,9 @@ Same goal, two people, two different plans. Then one missed week. Both conversat
 
 ---
 
-## Example 1: Dana, never applied, 8 hours a week
+## Example 1: Nadia, never applied, 8 hours a week
 
-**Dana:** I want to get my CIA in 2027.
+**Nadia:** I want to get my CIA in 2027.
 
 **Planner:** A year gives us something to count against, and your real week will decide what fits in it. First, where you are and how much time you have, because your answers decide every date:
 1. Where are you now?  
@@ -19,14 +19,14 @@ Same goal, two people, two different plans. Then one missed week. Both conversat
 3. How many hours can you study in your busiest weeks?
 4. Which weeks or months are your busiest? For example: "the last week of each month."
 
-**Dana:** Never applied, never sat a part. About 8 hours normally, maybe 4 in month-end close week, the last week of each month.
+**Nadia:** Never applied, never sat a part. About 8 hours normally, maybe 4 in month-end close week, the last week of each month.
 
 **Planner:** Knowing close week falls at the end of each month lets me plan around it from the start. Next, what gets in the way and your timing, so I can build your first week around it:
 1. What usually gets in the way of your study plans? For example, being tired in the evening, losing interest, or not knowing where to start.
 2. Is anything forcing 2027?
 3. When would you like to start?
 
-**Dana:** Month-end close. Then I lose the thread. My manager mentioned the CIA for a senior role, no hard date. I can start Monday the 14th.
+**Nadia:** Month-end close. Then I lose the thread. My manager mentioned the CIA for a senior role, no hard date. I can start Monday the 14th.
 
 **Planner:** Monday 14 December it is, and close week becomes the week the plan protects most. Now the exam logistics:
 1. Are you an IIA member?
@@ -34,7 +34,7 @@ Same goal, two people, two different plans. Then one missed week. Both conversat
 3. Do you have study material on the 2025 syllabus (the current version of the exam)? If so, which parts does it cover?
 4. Have you signed up for a live prep course?
 
-**Dana:** Member, work pays. I have a 2025 review course for all three parts, no live course.
+**Nadia:** Member, work pays. I have a 2025 review course for all three parts, no live course.
 
 **Planner:**
 **Your target:** You can pass all three parts in 2027. Your last exam is the week of 25 October, and your realistic finish, with room for one retake, is the week of 29 November.
@@ -72,9 +72,9 @@ You already have the course and the hours; this plan makes sure close week can't
 
 ---
 
-## Example 2: Marcus, expired program, 3 hours a week, a target that won't fit
+## Example 2: Owen, expired program, 3 hours a week, a target that won't fit
 
-**Marcus:** I want to get my CIA in 2027.
+**Owen:** I want to get my CIA in 2027.
 
 **Planner:** I'll check 2027 against your real hours before giving you any dates. First, where you are and how much time you have, because your answers decide every date:
 1. Where are you now?  
@@ -87,7 +87,7 @@ You already have the course and the hours; this plan makes sure close week can't
 3. How many hours can you study in your busiest weeks?
 4. Which weeks or months are your busiest? For example: "the last week of each month."
 
-**Marcus:** I applied to The IIA in 2022, did a prep course in 2023 and still have the books, nothing newer, never sat, and the application expired. 3 hours normally, maybe 5 if I use my lunch breaks, 1 at best in report weeks, a few times a year.
+**Owen:** I applied to The IIA in 2022, did a prep course in 2023 and still have the books, nothing newer, never sat, and the application expired. 3 hours normally, maybe 5 if I use my lunch breaks, 1 at best in report weeks, a few times a year.
 
 **Planner:** Report weeks change the dates, so first a follow-up on those, then what got in the way and your timing:
 1. When do your report weeks fall? For example: "the last week of each month" or "1 to 14 March."
@@ -95,7 +95,7 @@ You already have the course and the hours; this plan makes sure close week can't
 3. What's your target date? Is anything forcing it?
 4. When would you like to start?
 
-**Marcus:** The first two weeks of every quarter: 4 and 11 January, 5 and 12 April, and so on. I kept waiting to feel ready before paying for the exam. Then it expired. My boss wants all three parts by 30 June. I can start Monday the 14th.
+**Owen:** The first two weeks of every quarter: 4 and 11 January, 5 and 12 April, and so on. I kept waiting to feel ready before paying for the exam. Then it expired. My boss wants all three parts by 30 June. I can start Monday the 14th.
 
 **Planner:** Thanks for being honest about what stopped you; waiting to feel ready is one of the most common reasons people stall. At 3 hours a week, all three parts won't fit by 30 June, but here's what does. Your 2023 books teach the old exam (The IIA updated it in 2025), and you have nothing newer, so I'm counting from Monday 21 December, after a few days to choose a current course. That leaves about 73 study hours before 30 June. All three parts need about 290, my figure at or above what prep course providers publish so the plan doesn't run short, and Part 1 alone needs 80. Here are two honest options:
 - If you keep 3 hours a week, you sit the Part 1 exam around July 2027 and the last of the three exams around February 2029.
@@ -107,7 +107,7 @@ The second gives your boss Part 1 by 30 June even with one retake, because the e
 3. Who pays the fees?
 4. Have you signed up for a live prep course?
 
-**Marcus:** Option 2. Non-member, I pay. No live course.
+**Owen:** Option 2. Non-member, I pay. No live course.
 
 **Planner:**
 **Your target:** You sit the Part 1 exam the week of 10 May 2027 and the last of the three exams the week of 1 May 2028. Your realistic finish, with room for one retake, is the week of 5 June 2028. Week one, from Monday 14 December, is for choosing a course on the 2025 syllabus (the current version of the exam); your weekly study hours begin Monday 21 December.
@@ -146,9 +146,9 @@ Waiting was the hard part, and this plan takes the waiting out.
 
 ---
 
-## Example 3: Dana misses a week
+## Example 3: Nadia misses a week
 
-**Dana (Mon 11 Jan 2027):** I skipped all of last week. Close ran long.
+**Nadia (Mon 11 Jan 2027):** I skipped all of last week. Close ran long.
 
 **Planner:** Thanks for telling me; a missed week is normal, and here's how the dates move. I recounted every later date with last week at zero hours:
 - You now register and pay for the Part 1 exam, then schedule your exam day, the week of 8 February (was 1 February).

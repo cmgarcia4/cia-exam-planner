@@ -8,7 +8,7 @@ It's a folder you drop into a Claude Project, for people working full time who w
 
 Both of them said the same thing: *"I want to get my CIA in 2027."*
 
-| | Dana | Marcus |
+| | Nadia | Owen |
 |---|---|---|
 | **Where they are** | Never applied | Application expired, never sat an exam |
 | **Hours a week** | 8, or 4 at month-end close | 3, or 5 using lunch breaks; 1 in report weeks |
